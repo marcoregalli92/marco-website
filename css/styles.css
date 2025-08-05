@@ -1,0 +1,71 @@
+
+body {
+    margin: 0;
+    font-family: 'Helvetica Neue', sans-serif;
+    background: black;
+    color: white;
+}
+.hero {
+    background: url('../images/hero.jpg') no-repeat center center;
+    background-size: cover;
+    padding: 2rem;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.logo .bar {
+    display: inline-block;
+    width: 6px;
+    height: 20px;
+    background: white;
+    margin: 0 2px;
+}
+.logo .dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background: yellow;
+    border-radius: 50%;
+    margin-left: 6px;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+    text-transform: lowercase;
+}
+.yellow-button {
+    background: yellow;
+    color: black;
+    padding: 0.8rem 1.5rem;
+    border: none;
+    border-radius: 50px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.cta, .about, .services {
+    padding: 4rem 2rem;
+    text-align: center;
+}
+.highlight {
+    color: yellow;
+}
+.grid, .service-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    padding: 2rem;
+}
+.grid-item {
+    background: #333;
+    height: 200px;
+}
+.center {
+    margin-top: 2rem;
+}
